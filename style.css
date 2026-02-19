@@ -1,0 +1,138 @@
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #100f0f;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.chat-container {
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #4c044a;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.chat-header {
+    justify-content: flex-start;
+    background-color: purple;
+    border: solid 4px rgb(98, 13, 27);
+    border-radius: 8px 8px 0px 0px;
+    padding-left: 8px;
+}
+
+.chat-header h1 {
+    color: white;
+    font-family: Verdana;
+}
+
+.chat-messages {
+    display: flex;
+    justify-content: center;
+    height: 680px;
+    background-color: rgb(54, 51, 51);
+    color: white;
+    margin-top: 10px;
+}
+
+.chat-form {
+    justify-content: flex-end;
+    background-color: rgb(58, 2, 58);
+    margin-top: 20px;
+}
+
+.chat-form input {
+    border: solid purple 2px;
+    flex-grow: 1;
+    padding: 10px;
+    border-radius: 4px;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.chat-form button {
+    border: solid purple 2px;
+    background-color: violet;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* TABLETTE */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .chat-container {
+        background-color: blue;
+        width: 95%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .chat-messages {
+        display: flex;
+        max-width: 85%;
+        max-height: 150%;
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .chat-form {
+        display: contents;
+    }
+
+    #user-input,
+    .bouton {
+        background-color: red;
+        padding: 10px 12px;
+        font-size: 15px;
+        justify-self: flex-end;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .chat-container {
+        background-color: blue;
+        width: 95%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .chat-messages {
+        display: flex;
+        max-width: 85%;
+        max-height: 150%;
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .chat-form {
+        display: contents;
+    }
+
+    #user-input,
+    .bouton {
+        background-color: red;
+        padding: 10px 12px;
+        font-size: 15px;
+        justify-self: flex-end;
+    }
+}
